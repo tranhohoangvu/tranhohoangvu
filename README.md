@@ -85,6 +85,6 @@ Computer Science graduate from **Ton Duc Thang University** focusing on **Backen
 
 ### 💡 Quote of the Day
 
-> "Although the world is full of suffering, it is also full of the overcoming of it."
+> "Before software can be reusable it first has to be usable."
 >
-> — *Helen Keller*
+> — *Ralph Johnson*
