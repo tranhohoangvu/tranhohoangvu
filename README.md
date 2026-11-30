@@ -85,6 +85,6 @@ Computer Science graduate from **Ton Duc Thang University** focusing on **Backen
 
 ### 💡 Quote of the Day
 
-> "Before software can be reusable it first has to be usable."
+> "It's not a bug — it's an undocumented feature."
 >
-> — *Ralph Johnson*
+> — *Anonymous*
