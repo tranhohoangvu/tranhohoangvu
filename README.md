@@ -85,6 +85,6 @@ Computer Science graduate from **Ton Duc Thang University** focusing on **Backen
 
 ### 💡 Quote of the Day
 
-> "It's not a bug — it's an undocumented feature."
+> "Code is like humor. When you have to explain it, it's bad."
 >
-> — *Anonymous*
+> — *Cory House*
