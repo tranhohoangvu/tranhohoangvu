@@ -85,6 +85,6 @@ Computer Science graduate from **Ton Duc Thang University** focusing on **Backen
 
 ### 💡 Quote of the Day
 
-> "Code is like humor. When you have to explain it, it's bad."
+> "In any moment of decision, the best thing you can do is the right thing. The worst thing you can do is nothing."
 >
-> — *Cory House*
+> — *Theodore Roosevelt*
