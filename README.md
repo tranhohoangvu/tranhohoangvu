@@ -85,6 +85,6 @@ Computer Science graduate from **Ton Duc Thang University** focusing on **Backen
 
 ### 💡 Quote of the Day
 
-> "In any moment of decision, the best thing you can do is the right thing. The worst thing you can do is nothing."
+> "Generosity is giving more than you can, and pride is taking less than you need."
 >
-> — *Theodore Roosevelt*
+> — *Kahlil Gibran*
