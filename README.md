@@ -85,6 +85,6 @@ Computer Science graduate from **Ton Duc Thang University** focusing on **Backen
 
 ### 💡 Quote of the Day
 
-> "Generosity is giving more than you can, and pride is taking less than you need."
+> "One of my most productive days was throwing away 1,000 lines of code."
 >
-> — *Kahlil Gibran*
+> — *Ken Thompson*
