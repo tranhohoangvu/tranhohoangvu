@@ -85,6 +85,6 @@ Computer Science graduate from **Ton Duc Thang University** focusing on **Backen
 
 ### 💡 Quote of the Day
 
-> "One of my most productive days was throwing away 1,000 lines of code."
+> "The best error message is the one that never shows up."
 >
-> — *Ken Thompson*
+> — *Thomas Fuchs*
