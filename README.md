@@ -85,6 +85,6 @@ Computer Science graduate from **Ton Duc Thang University** focusing on **Backen
 
 ### 💡 Quote of the Day
 
-> "The best error message is the one that never shows up."
+> "Nothing can survive without food. Everything we consume acts either to heal us or to poison us."
 >
-> — *Thomas Fuchs*
+> — *Thich Nhat Hanh*
