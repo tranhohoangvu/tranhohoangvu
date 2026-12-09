@@ -85,6 +85,6 @@ Computer Science graduate from **Ton Duc Thang University** focusing on **Backen
 
 ### 💡 Quote of the Day
 
-> "First, solve the problem. Then, write the code."
+> "Programs must be written for people to read, and only incidentally for machines to execute."
 >
-> — *John Johnson*
+> — *Harold Abelson*
