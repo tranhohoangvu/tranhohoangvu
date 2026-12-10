@@ -85,6 +85,6 @@ Computer Science graduate from **Ton Duc Thang University** focusing on **Backen
 
 ### 💡 Quote of the Day
 
-> "Programs must be written for people to read, and only incidentally for machines to execute."
+> "Look for 3 things in a person. Intelligence, Energy, & Integrity. If they don't have the last one, don't even bother with the first two."
 >
-> — *Harold Abelson*
+> — *Warren Buffett*
