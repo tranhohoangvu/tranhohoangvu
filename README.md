@@ -44,29 +44,51 @@ Computer Science graduate from **Ton Duc Thang University** focusing on **Backen
 
 ---
 
-### 🧰 Tech Stack
+### 📊 GitHub Dashboard & Tech Stack
 
-![Node.js](https://img.shields.io/badge/Node.js-333?style=flat-square&logo=node.js)
-![Express.js](https://img.shields.io/badge/Express.js-333?style=flat-square&logo=express)
-![Next.js](https://img.shields.io/badge/Next.js-333?style=flat-square&logo=next.js)
-![TypeScript](https://img.shields.io/badge/TypeScript-333?style=flat-square&logo=typescript)
-![Python](https://img.shields.io/badge/Python-333?style=flat-square&logo=python)
-![FastAPI](https://img.shields.io/badge/FastAPI-333?style=flat-square&logo=fastapi)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-333?style=flat-square&logo=postgresql)
-![MongoDB](https://img.shields.io/badge/MongoDB-333?style=flat-square&logo=mongodb)
-![Docker](https://img.shields.io/badge/Docker-333?style=flat-square&logo=docker)
-![Git](https://img.shields.io/badge/Git-333?style=flat-square&logo=git)
-![REST API](https://img.shields.io/badge/REST%20API-333?style=flat-square)
-
----
-
-### 📊 GitHub Stats
+<table align="center" width="100%">
+  <tr>
+    <th width="55%" align="center">📈 GitHub Activity</th>
+    <th width="45%" align="center">🧰 Tech Stack &amp; Languages</th>
+  </tr>
+  <tr>
+    <td width="55%" align="center" valign="middle">
+      <a href="https://github.com/tranhohoangvu">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=tranhohoangvu&amp;show_icons=true&amp;hide_border=true&amp;bg_color=00000000&amp;title_color=60A5FA&amp;icon_color=3B82F6&amp;text_color=E6EDF3&amp;cache_seconds=86400" />
+          <img src="https://github-stats-extended.vercel.app/api?username=tranhohoangvu&amp;show_icons=true&amp;hide_border=true&amp;bg_color=00000000&amp;title_color=2563EB&amp;icon_color=2563EB&amp;text_color=24292F&amp;cache_seconds=86400" width="380" alt="GitHub Stats" />
+        </picture>
+      </a>
+      <br />
+      <a href="https://github.com/tranhohoangvu#contributions">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=tranhohoangvu&amp;hide_border=true&amp;background=00000000&amp;ring=3B82F6&amp;fire=60A5FA&amp;currStreakLabel=60A5FA&amp;sideLabels=8B949E&amp;currStreakNum=60A5FA&amp;sideNums=E6EDF3&amp;dates=8B949E&amp;stroke=30363D&amp;timezone=Asia%2FHo_Chi_Minh" />
+          <img src="https://streak-stats.demolab.com/?user=tranhohoangvu&amp;hide_border=true&amp;background=00000000&amp;ring=2563EB&amp;fire=1D4ED8&amp;currStreakLabel=2563EB&amp;sideLabels=475569&amp;currStreakNum=1D4ED8&amp;sideNums=24292F&amp;dates=475569&amp;stroke=D8DEE4&amp;timezone=Asia%2FHo_Chi_Minh" width="380" alt="GitHub Contribution Streak" />
+        </picture>
+      </a>
+    </td>
+    <td width="45%" align="center" valign="middle">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nodejs,express,nextjs,ts,python,fastapi,postgres,mongodb,docker,git,github,vscode&amp;perline=6&amp;theme=dark" />
+        <img src="https://skillicons.dev/icons?i=nodejs,express,nextjs,ts,python,fastapi,postgres,mongodb,docker,git,github,vscode&amp;perline=6&amp;theme=light" width="260" alt="Node.js, Express, Next.js, TypeScript, Python, FastAPI, PostgreSQL, MongoDB, Docker, Git, GitHub, VS Code" />
+      </picture>
+      <br /><br />
+      <a href="https://github.com/tranhohoangvu?tab=repositories">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=tranhohoangvu&amp;layout=compact&amp;langs_count=8&amp;hide_border=true&amp;bg_color=00000000&amp;title_color=60A5FA&amp;text_color=E6EDF3&amp;cache_seconds=86400" />
+          <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=tranhohoangvu&amp;layout=compact&amp;langs_count=8&amp;hide_border=true&amp;bg_color=00000000&amp;title_color=2563EB&amp;text_color=24292F&amp;cache_seconds=86400" width="290" alt="Top Languages" />
+        </picture>
+      </a>
+    </td>
+  </tr>
+</table>
 
 <p align="center">
-  <img height="155" alt="GitHub Stats"
-       src="https://github-stats-extended.vercel.app/api?username=tranhohoangvu&show_icons=true&theme=transparent&hide_border=true&cache_seconds=86400" />
-  <img height="155" alt="Top Languages"
-       src="https://github-stats-extended.vercel.app/api/top-langs/?username=tranhohoangvu&layout=compact&theme=transparent&hide_border=true&langs_count=8&cache_seconds=86400" />
+  <strong>🐍 Contribution Snake</strong><br />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tranhohoangvu/tranhohoangvu/output/github-contribution-grid-snake-dark.svg" />
+    <img src="https://raw.githubusercontent.com/tranhohoangvu/tranhohoangvu/output/github-contribution-grid-snake.svg" width="760" alt="GitHub Contribution Snake" />
+  </picture>
 </p>
 
 ---
@@ -85,6 +107,6 @@ Computer Science graduate from **Ton Duc Thang University** focusing on **Backen
 
 ### 💡 Quote of the Day
 
-> "Look for 3 things in a person. Intelligence, Energy, & Integrity. If they don't have the last one, don't even bother with the first two."
+> "Java is to JavaScript what car is to carpet."
 >
-> — *Warren Buffett*
+> — *Chris Heilmann*
