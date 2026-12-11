@@ -85,6 +85,6 @@ Computer Science graduate from **Ton Duc Thang University** focusing on **Backen
 
 ### 💡 Quote of the Day
 
-> "Look for 3 things in a person. Intelligence, Energy, & Integrity. If they don't have the last one, don't even bother with the first two."
+> "The only way to learn a new programming language is by writing programs in it."
 >
-> — *Warren Buffett*
+> — *Dennis Ritchie*
