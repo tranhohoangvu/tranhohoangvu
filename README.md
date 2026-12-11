@@ -26,11 +26,13 @@
 
 ## 01. About Me <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/People/Man%20Technologist.png" alt="Technologist" width="18" height="18" />
 
-<img align="right" hspace="28" alt="Coding" width="220" src="https://media.giphy.com/media/SWoSkN6DxTszqIKEqv/giphy.gif" />
+<img align="right" alt="Coding" width="195" src="https://media.giphy.com/media/SWoSkN6DxTszqIKEqv/giphy.gif" />
 
-I'm **Hoàng Vũ**, a Computer Science graduate from **Ton Duc Thang University**, interested in building backend systems, integrating AI into practical applications, and automating complex workflows.
+I'm **Hoàng Vũ**, a Computer Science graduate from **Ton Duc Thang University**,<br />
+focused on building backend systems, integrating AI, and automating workflows.
 
-I enjoy turning ideas into functional software — from designing database architectures and RESTful APIs to developing intelligent automation pipelines.
+I enjoy turning ideas into functional software — from database architectures<br />
+and RESTful APIs to intelligent automation pipelines.
 
 - 🎓 Computer Science — Ton Duc Thang University
 - 💼 Former Backend Developer Intern at TMA Solutions
@@ -44,10 +46,7 @@ I enjoy turning ideas into functional software — from designing database archi
 ## 02. Technical Skills <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Hammer%20and%20Wrench.png" alt="Tools" width="18" height="18" />
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nodejs,express,ts,js,python,fastapi,nextjs,react,postgres,supabase,mongodb,docker,nginx,prometheus,grafana,git,github,vscode&amp;perline=9&amp;theme=dark" />
-    <img height="72" src="https://skillicons.dev/icons?i=nodejs,express,ts,js,python,fastapi,nextjs,react,postgres,supabase,mongodb,docker,nginx,prometheus,grafana,git,github,vscode&amp;perline=9&amp;theme=light" alt="Tech Stack" />
-  </picture>
+  <img height="72" src="https://skillicons.dev/icons?i=nodejs,express,ts,js,python,fastapi,nextjs,react,postgres,supabase,mongodb,docker,nginx,prometheus,grafana,git,github,vscode&amp;perline=9" alt="Tech Stack" />
   <br /><br />
   <img src="https://img.shields.io/badge/Gemini%20Vision-1E293B?style=flat-square&logo=googlegemini&logoColor=8E75B2" alt="Gemini Vision" />
   <img src="https://img.shields.io/badge/PaddleOCR-1E293B?style=flat-square" alt="PaddleOCR" />
@@ -108,9 +107,9 @@ I enjoy turning ideas into functional software — from designing database archi
 
 ## 06. Quote of the Day <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Light%20Bulb.png" alt="Light Bulb" width="18" height="18" />
 
-> "One of my most productive days was throwing away 1,000 lines of code."
+> "Simplicity is the soul of efficiency."
 >
-> — *Ken Thompson*
+> — *Austin Freeman*
 
 ---
 
