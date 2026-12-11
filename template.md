@@ -26,20 +26,18 @@
 
 ## 01. About Me <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/People/Man%20Technologist.png" alt="Technologist" width="18" height="18" />
 
-<img align="right" alt="Coding" width="235" src="https://media.giphy.com/media/SWoSkN6DxTszqIKEqv/giphy.gif" />
+<p align="center">
+  <img alt="Coding" width="160" src="https://media.giphy.com/media/SWoSkN6DxTszqIKEqv/giphy.gif" />
+</p>
 
-I'm **Hoàng Vũ**, a Computer Science graduate from **Ton Duc Thang University**,<br />
-focused on building backend systems, integrating AI, and automating workflows.
+I'm **Hoàng Vũ**, a Computer Science graduate from **Ton Duc Thang University**, interested in building backend systems, integrating AI into practical applications, and automating complex workflows.
 
-I enjoy turning ideas into functional software — from database architectures<br />
-and RESTful APIs to intelligent automation pipelines.
+I enjoy turning ideas into functional software — from designing database architectures and RESTful APIs to developing intelligent automation pipelines.
 
 - 🎓 Computer Science — Ton Duc Thang University
 - 💼 Former Backend Developer Intern at TMA Solutions
 - ⚙️ Focus: Backend Engineering, Applied AI & Automation
 - 📍 Ho Chi Minh City, Vietnam
-
-<br clear="right" />
 
 ---
 
@@ -58,7 +56,9 @@ and RESTful APIs to intelligent automation pipelines.
 
 ## 03. Experience <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Briefcase.png" alt="Briefcase" width="18" height="18" />
 
-<img align="right" hspace="28" alt="Experience" width="125" src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif" />
+<p align="center">
+  <img alt="Experience" width="120" src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif" />
+</p>
 
 **Backend Developer Intern — TMA Solutions** *(Mar 2026 – Jun 2026 · Full-time · On-site)*
 
@@ -66,20 +66,20 @@ and RESTful APIs to intelligent automation pipelines.
 - Integrated Jira REST API, JQL and Atlassian Document Format (ADF).
 - Worked with OpenClaw and AI-powered workflows to automate backend tasks.
 
-<br clear="right" />
-
 ---
 
 ## 04. Featured Projects <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Rocket.png" alt="Rocket" width="18" height="18" />
 
-| Project | Key Highlights | Tech Stack |
-| :--- | :--- | :--- |
-| 🏥 **[BookingCare](https://github.com/tranhohoangvu/booking-care)** | Healthcare appointment booking platform with atomic scheduling, PostgreSQL RLS & RBAC | `Next.js 15` `TypeScript` `Supabase` `PostgreSQL` |
-| 🏫 **[SchoolOps](https://github.com/tranhohoangvu/school-ops)** | School operations platform with dynamic per-class RBAC, attendance, seating, teacher assignments & timetable conflict prevention | `Next.js 16` `React 19` `TypeScript` `Express` `PostgreSQL` |
-| 🎓 **[CourseHub LMS](https://github.com/tranhohoangvu/coursehub-lms)** | Full-stack LMS with modular MVC backend, native `pg` driver, rate limiting & paginated REST APIs | `React` `Node.js` `Express` `PostgreSQL` |
-| 📄 **[PDF Vision OCR](https://github.com/tranhohoangvu/pdf-vision-ocr)** | Intelligent document processing pipeline with OCR extraction, Vision AI fallback & batch export | `FastAPI` `PaddleOCR` `Gemini Vision` `Streamlit` |
-| ☁️ **[MyMiniCloud](https://github.com/tranhohoangvu/tranhohoangvuminiclouddemo)** | Cloud simulation with Nginx API gateway, Keycloak OIDC authentication & Prometheus/Grafana monitoring | `Docker Compose` `Nginx` `Keycloak` `Prometheus` `Grafana` |
-| 🛒 **[E-Commerce Platform](https://github.com/tranhohoangvu/E-Commerce-Website)** | Full-stack commerce system with VNPAY payment, Google OAuth, Socket.IO & CI/CD | `React` `Express` `MongoDB` `Docker` |
+<p align="center">
+  <img alt="Code" width="140" src="https://media1.tenor.com/m/HgNcV40GVqoAAAAC/code.gif" />
+</p>
+
+- 🏥 **[BookingCare](https://github.com/tranhohoangvu/booking-care)** — Healthcare appointment booking platform with atomic scheduling, PostgreSQL RLS & RBAC *(Next.js 15, TypeScript, Supabase, PostgreSQL)*.
+- 🏫 **[SchoolOps](https://github.com/tranhohoangvu/school-ops)** — School operations management platform with dynamic per-class RBAC, attendance, seating arrangements, teacher assignments & timetable conflict prevention *(Next.js 16, React 19, TypeScript, Express, PostgreSQL)*.
+- 🎓 **[CourseHub LMS](https://github.com/tranhohoangvu/coursehub-lms)** — Full-stack LMS with modular MVC backend, native pg driver, rate limiting & paginated REST APIs *(React, Node.js/Express, PostgreSQL)*.
+- 📄 **[PDF Vision OCR](https://github.com/tranhohoangvu/pdf-vision-ocr)** — Intelligent document processing pipeline with OCR extraction, Vision AI fallback & batch export *(FastAPI, PaddleOCR, Gemini Vision, Streamlit)*.
+- ☁️ **[MyMiniCloud](https://github.com/tranhohoangvu/tranhohoangvuminiclouddemo)** — Cloud simulation with Nginx API gateway, Keycloak OIDC authentication & Prometheus/Grafana monitoring *(Docker Compose)*.
+- 🛒 **[E-Commerce Platform](https://github.com/tranhohoangvu/E-Commerce-Website)** — Full-stack commerce system with VNPAY payment, Google OAuth, Socket.IO & CI/CD *(React, Express, MongoDB, Docker)*.
 
 ---
 
@@ -112,10 +112,6 @@ and RESTful APIs to intelligent automation pipelines.
 ---
 
 ## 07. Let's Connect <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/E-Mail.png" alt="E-Mail" width="18" height="18" />
-
-<p align="center">
-  <img alt="Code" width="140" src="https://media1.tenor.com/m/HgNcV40GVqoAAAAC/code.gif" />
-</p>
 
 <p align="center">
   <a href="https://github.com/tranhohoangvu">
