@@ -26,7 +26,7 @@
 
 ## 01. About Me <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/People/Man%20Technologist.png" alt="Technologist" width="18" height="18" />
 
-<img align="right" alt="Coding" width="195" src="https://media.giphy.com/media/SWoSkN6DxTszqIKEqv/giphy.gif" />
+<img align="right" alt="Coding" width="235" src="https://media.giphy.com/media/SWoSkN6DxTszqIKEqv/giphy.gif" />
 
 I'm **Hoàng Vũ**, a Computer Science graduate from **Ton Duc Thang University**,<br />
 focused on building backend systems, integrating AI, and automating workflows.
