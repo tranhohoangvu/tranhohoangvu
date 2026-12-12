@@ -104,19 +104,16 @@ I enjoy turning ideas into functional software — from designing database archi
 </p>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tranhohoangvu/tranhohoangvu/output/github-contribution-grid-snake-dark.svg" />
-    <img width="740" src="https://raw.githubusercontent.com/tranhohoangvu/tranhohoangvu/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake" />
-  </picture>
+  <img width="740" src="https://raw.githubusercontent.com/tranhohoangvu/tranhohoangvu/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake" />
 </p>
 
 ---
 
 ## 06. Quote of the Day <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Light%20Bulb.png" alt="Light Bulb" width="18" height="18" />
 
-> "The best error message is the one that never shows up."
+> "Perfection is achieved not when there is nothing more to add, but when there is nothing left to take away."
 >
-> — *Thomas Fuchs*
+> — *Antoine de Saint-Exupéry*
 
 ---
 
