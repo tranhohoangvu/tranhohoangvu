@@ -111,9 +111,9 @@ I enjoy turning ideas into functional software — from designing database archi
 
 ## 06. Quote of the Day <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Light%20Bulb.png" alt="Light Bulb" width="18" height="18" />
 
-> "Don't be afraid to stand for what you believe in, even if that means standing alone."
+> "One of my most productive days was throwing away 1,000 lines of code."
 >
-> — *Unknown*
+> — *Ken Thompson*
 
 ---
 
