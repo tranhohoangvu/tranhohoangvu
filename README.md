@@ -111,9 +111,9 @@ I enjoy turning ideas into functional software — from designing database archi
 
 ## 06. Quote of the Day <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Light%20Bulb.png" alt="Light Bulb" width="18" height="18" />
 
-> "There's a very deep connection among human beings. All we have to do is open our minds to it."
+> "First, solve the problem. Then, write the code."
 >
-> — *Yanni*
+> — *John Johnson*
 
 ---
 
