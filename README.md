@@ -111,9 +111,9 @@ I enjoy turning ideas into functional software — from designing database archi
 
 ## 06. Quote of the Day <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Light%20Bulb.png" alt="Light Bulb" width="18" height="18" />
 
-> "If debugging is the process of removing software bugs, then programming must be the process of putting them in."
+> "Your only obligation in any lifetime is to be true to yourself."
 >
-> — *Edsger Dijkstra*
+> — *Richard Bach*
 
 ---
 
