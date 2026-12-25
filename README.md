@@ -111,9 +111,9 @@ I enjoy turning ideas into functional software — from designing database archi
 
 ## 06. Quote of the Day <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Light%20Bulb.png" alt="Light Bulb" width="18" height="18" />
 
-> "Your only obligation in any lifetime is to be true to yourself."
+> "If a thing is worth doing, it is worth doing badly."
 >
-> — *Richard Bach*
+> — *Gilbert Chesterton*
 
 ---
 
