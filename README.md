@@ -111,9 +111,9 @@ I enjoy turning ideas into functional software — from designing database archi
 
 ## 06. Quote of the Day <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Light%20Bulb.png" alt="Light Bulb" width="18" height="18" />
 
-> "Talk is cheap. Show me the code."
+> "Don't let the noise of others opinions drown out your inner voice."
 >
-> — *Linus Torvalds*
+> — *Steve Jobs*
 
 ---
 
