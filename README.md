@@ -111,9 +111,9 @@ I enjoy turning ideas into functional software — from designing database archi
 
 ## 06. Quote of the Day <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Light%20Bulb.png" alt="Light Bulb" width="18" height="18" />
 
-> "Life is much like going to the gym. The most painful part is deciding to go. Once you get past that, it's easy."
+> "The only way to learn a new programming language is by writing programs in it."
 >
-> — *Robert Kiyosaki*
+> — *Dennis Ritchie*
 
 ---
 
