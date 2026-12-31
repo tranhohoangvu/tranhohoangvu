@@ -111,9 +111,9 @@ I enjoy turning ideas into functional software — from designing database archi
 
 ## 06. Quote of the Day <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Light%20Bulb.png" alt="Light Bulb" width="18" height="18" />
 
-> "Talk is cheap. Show me the code."
+> "Programs must be written for people to read, and only incidentally for machines to execute."
 >
-> — *Linus Torvalds*
+> — *Harold Abelson*
 
 ---
 
