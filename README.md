@@ -111,9 +111,9 @@ I enjoy turning ideas into functional software — from designing database archi
 
 ## 06. Quote of the Day <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Light%20Bulb.png" alt="Light Bulb" width="18" height="18" />
 
-> "If you want to make God laugh, tell him about your plans."
+> "The best error message is the one that never shows up."
 >
-> — *Woody Allen*
+> — *Thomas Fuchs*
 
 ---
 
